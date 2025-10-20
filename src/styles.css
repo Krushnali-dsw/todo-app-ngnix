@@ -1,0 +1,18 @@
+:root{
+  --bg: #f7f7fb;
+  --card: #fff;
+  --accent: #6366f1;
+}
+body{font-family: system-ui, sans-serif;background:var(--bg);margin:0;padding:20px;}
+.app{max-width:640px;margin:24px auto;padding:20px;background:var(--card);border-radius:8px;box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+h1{margin:0 0 12px}
+.todo-form{display:flex;gap:8px;margin-bottom:12px}
+.todo-form input{flex:1;padding:8px;border:1px solid #ddd;border-radius:6px}
+.todo-form button{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:6px}
+.todo-list{list-style:none;padding:0;margin:0}
+.todo-item{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #f0f0f0}
+.todo-item:first-child{border-top:0}
+.todo-item input[type=checkbox]{width:18px;height:18px}
+.todo-item span.done{text-decoration:line-through;color:#888}
+.todo-item button{margin-left:auto;background:transparent;border:1px solid #ddd;padding:6px 8px;border-radius:6px}
+.empty{color:#666}
